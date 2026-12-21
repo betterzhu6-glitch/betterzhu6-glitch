@@ -20,17 +20,20 @@
 
 ## 🧭 按场景快速定位工具与教程
 
-### 1. Codex / GPT 登录卡在 `add-phone` 手机验证（过验证 & 环境自检）
-- **开源工具仓**：[**codex-login-troubleshooter**](https://github.com/betterzhu6-glitch/codex-login-troubleshooter) — 零依赖 6 项深度预检（OAuth 回调、代理分流、IPv4/ASN、IPv6 泄漏、Cloudflare 边缘路由、NTP 时钟），[Releases](https://github.com/betterzhu6-glitch/codex-login-troubleshooter/releases) 提供独立脚本直接下载运行。
+### 1. AI 编程终端三合一体检（Codex CLI / Claude Code / Gemini CLI）
+- **开源工具仓**：[**ai-cli-env-doctor**](https://github.com/betterzhu6-glitch/ai-cli-env-doctor) — 零依赖跨平台脚本，一键排查 `403`、代理未继承、`AggregateError [ETIMEDOUT]`、`1455` 端口占用、三大 API Key 冲突与 IPv6 泄漏。[在线文档页](https://betterzhu6-glitch.github.io/ai-cli-env-doctor/) ｜ [Releases](https://github.com/betterzhu6-glitch/ai-cli-env-doctor/releases)
+
+### 2. Codex / GPT 登录卡在 `add-phone` 手机验证（过验证 & 环境自检）
+- **开源工具仓**：[**codex-login-troubleshooter**](https://github.com/betterzhu6-glitch/codex-login-troubleshooter) — 零依赖 7 项深度预检（`auth.json`、`1455` 端口、代理分流、IPv4/ASN、IPv6 泄漏、Cloudflare 边缘路由、NTP 时钟），[在线文档页](https://betterzhu6-glitch.github.io/codex-login-troubleshooter/) ｜ [Releases](https://github.com/betterzhu6-glitch/codex-login-troubleshooter/releases) 提供独立脚本直接下载运行。
 - **免费图文指南**：[Codex 福利教程与短信接码实操](https://gptwelfare.com/guides/codex-welfare-sms-guide/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-codex-sms-guide) ｜ [OpenAI / Codex / Google 通用接码避坑](https://gptwelfare.com/guides/sms-verification-guide/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-sms-guide)
 - **按需核对入口**：[单次接码 · 渠道2](https://goodshopit.online/products/codex-phone-once-channel-2?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-sms-ch2) ｜ [30 天独享保号（2 条短信）](https://goodshopit.online/products/goodshop-openai-pingme-30d?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-sms-30d) ｜ [跳过验证 · Codex API 10M 包](https://goodshopit.online/products/goodshop-prodseller-codex10m?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-codex-api10m)
 
-### 2. Codex / ChatGPT Plus 怎么充值 & 开通后报 `insufficient_quota`
+### 3. Codex / ChatGPT Plus 怎么充值 & 开通后报 `insufficient_quota`
 - **开源工具仓**：[**codex-cli-setup-and-billing-guide-zh**](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh) — 零密钥排查 `OPENAI_API_KEY` 三层环境变量冲突，内置 [2026 国内 GPT 充值完整指南](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh/blob/main/docs/chatgpt-recharge-guide.md) 与 [Releases](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh/releases) 独立脚本。
 - **免费图文指南**：[Codex 怎么充值（订阅 / 点数 / API 对照）](https://gptwelfare.com/guides/codex-recharge/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-codex-recharge) ｜ [GPT 怎么充值图文教程](https://gptwelfare.com/guides/gpt-recharge/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-gpt-recharge)
 - **按需核对入口**：[ChatGPT Plus 本人账号直充](https://goodshopit.online/products/goodshop-gpt-plus-direct?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-gpt-plus) ｜ [Codex 250 点数加购](https://goodshopit.online/products/goodshop-gpt-credit250-direct?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-credit250) ｜ [GPT & Codex 全部分类页](https://goodshopit.online/categories/gpt-recharge?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-gpt-cat)
 
-### 3. Google Gemini Pro / Antigravity 学生认证与日区优惠
+### 4. Google Gemini Pro / Antigravity 学生认证与日区优惠
 - **开源指南仓**：[**gemini-pro-jp-student-guide**](https://github.com/betterzhu6-glitch/gemini-pro-jp-student-guide)（日区三档方案对比与 FAQ） ｜ [**google-pro-helper**](https://github.com/betterzhu6-glitch/google-pro-helper)（安全维护分支）
 - **免费图文指南**：[Gemini 学生认证与日区 Antigravity 教程](https://gptwelfare.com/guides/gemini-student-guide/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-gemini-guide) ｜ [SheerID 学生认证排错指南](https://gptwelfare.com/guides/sheerid-student-verify/?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-sheerid-guide)
 - **按需核对入口**：[Gemini 日区 / 美区直充分类](https://goodshopit.online/categories/gemini?utm_source=github&utm_medium=profile&utm_campaign=github-profile&utm_content=card-gemini-cat)
